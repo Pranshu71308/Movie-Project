@@ -1,0 +1,1218 @@
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\appsettings.Development.json
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\appsettings.json
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.staticwebassets.runtime.json
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.exe
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.deps.json
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.runtimeconfig.json
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.pdb
+D:\.NET Project\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.GeneratedMSBuildEditorConfig.editorconfig
+D:\.NET Project\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.AssemblyInfoInputs.cache
+D:\.NET Project\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.AssemblyInfo.cs
+D:\.NET Project\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.csproj.CoreCompileInputs.cache
+D:\.NET Project\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.MvcApplicationPartsAssemblyInfo.cache
+D:\.NET Project\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.RazorAssemblyInfo.cache
+D:\.NET Project\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.RazorAssemblyInfo.cs
+D:\.NET Project\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets.build.json
+D:\.NET Project\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets.development.json
+D:\.NET Project\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets\msbuild.DBConnectAjax.Microsoft.AspNetCore.StaticWebAssets.props
+D:\.NET Project\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets\msbuild.build.DBConnectAjax.props
+D:\.NET Project\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.DBConnectAjax.props
+D:\.NET Project\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.DBConnectAjax.props
+D:\.NET Project\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets.pack.json
+D:\.NET Project\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\.NET Project\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\scopedcss\bundle\DBConnectAjax.styles.css
+D:\.NET Project\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\scopedcss\projectbundle\DBConnectAjax.bundle.scp.css
+D:\.NET Project\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\refint\DBConnectAjax.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.pdb
+D:\.NET Project\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.genruntimeconfig.cache
+D:\.NET Project\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\ref\DBConnectAjax.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Net.Http.Formatting.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Web.Http.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Npgsql.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.csproj.AssemblyReference.cache
+D:\.NET Project\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnec.48E83026.Up2Date
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Humanizer.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.Build.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.Common.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.Configuration.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.Frameworks.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.LibraryModel.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.Packaging.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.ProjectModel.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.Protocol.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.Versioning.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.CodeDom.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\af\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ar\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\az\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\bg\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\da\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\el\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fa\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\he\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\hr\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\hu\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\hy\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\id\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\is\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ku\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\lv\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\mt\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\nb\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\nl\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ro\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\sk\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\sl\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\sr\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\sv\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\uk\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\vi\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.barcodes.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.bouncy-castle-connector.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.forms.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.io.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.kernel.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.layout.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.pdfa.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.pdfua.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.sign.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.styledxmlparser.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.svg.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.commons.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.DotNet.PlatformAbstractions.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\PdfSharp.Charting.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\PdfSharp.Quality.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\PdfSharp.Snippets.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\PdfSharp.System.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\PdfSharp.WPFonts.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\PdfSharp.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\PdfSharp.Charting.resources.dll
+D:\.NET Project\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\PdfSharp.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\appsettings.Development.json
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\appsettings.json
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.staticwebassets.runtime.json
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.exe
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.deps.json
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.runtimeconfig.json
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.pdb
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Humanizer.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.barcodes.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.bouncy-castle-connector.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.forms.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.io.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.kernel.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.layout.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.pdfa.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.pdfua.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.sign.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.styledxmlparser.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.svg.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.commons.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Net.Http.Formatting.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Web.Http.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.Build.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.DotNet.PlatformAbstractions.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Npgsql.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.Common.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.Configuration.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.Frameworks.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.LibraryModel.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.Packaging.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.ProjectModel.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.Protocol.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.Versioning.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\PdfSharp.Charting.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\PdfSharp.Quality.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\PdfSharp.Snippets.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\PdfSharp.System.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\PdfSharp.WPFonts.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\PdfSharp.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.CodeDom.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\af\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ar\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\az\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\bg\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\da\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\el\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fa\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\he\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\hr\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\hu\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\hy\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\id\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\is\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ku\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\lv\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\mt\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\nb\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\nl\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ro\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\sk\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\sl\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\sr\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\sv\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\uk\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\vi\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\PdfSharp.Charting.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\PdfSharp.resources.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.csproj.AssemblyReference.cache
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.GeneratedMSBuildEditorConfig.editorconfig
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.AssemblyInfoInputs.cache
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.AssemblyInfo.cs
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.csproj.CoreCompileInputs.cache
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.MvcApplicationPartsAssemblyInfo.cache
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.RazorAssemblyInfo.cache
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.RazorAssemblyInfo.cs
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets.build.json
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets.development.json
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets\msbuild.DBConnectAjax.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets\msbuild.build.DBConnectAjax.props
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.DBConnectAjax.props
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.DBConnectAjax.props
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets.pack.json
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\scopedcss\bundle\DBConnectAjax.styles.css
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\scopedcss\projectbundle\DBConnectAjax.bundle.scp.css
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnec.48E83026.Up2Date
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\refint\DBConnectAjax.dll
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.pdb
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.genruntimeconfig.cache
+D:\Amnex-Projects to Show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\ref\DBConnectAjax.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\appsettings.Development.json
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\appsettings.json
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.staticwebassets.runtime.json
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.exe
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.deps.json
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.runtimeconfig.json
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.pdb
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Humanizer.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.barcodes.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.bouncy-castle-connector.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.forms.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.io.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.kernel.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.layout.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.pdfa.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.pdfua.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.sign.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.styledxmlparser.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.svg.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.commons.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Net.Http.Formatting.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Web.Http.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.Build.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.DotNet.PlatformAbstractions.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Npgsql.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.Common.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.Configuration.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.Frameworks.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.LibraryModel.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.Packaging.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.ProjectModel.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.Protocol.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.Versioning.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\PdfSharp.Charting.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\PdfSharp.Quality.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\PdfSharp.Snippets.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\PdfSharp.System.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\PdfSharp.WPFonts.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\PdfSharp.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.CodeDom.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\af\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ar\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\az\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\bg\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\da\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\el\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fa\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\he\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\hr\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\hu\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\hy\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\id\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\is\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ku\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\lv\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\mt\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\nb\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\nl\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ro\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\sk\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\sl\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\sr\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\sv\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\uk\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\vi\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\PdfSharp.Charting.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\PdfSharp.resources.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.csproj.AssemblyReference.cache
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.GeneratedMSBuildEditorConfig.editorconfig
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.AssemblyInfoInputs.cache
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.AssemblyInfo.cs
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.csproj.CoreCompileInputs.cache
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.MvcApplicationPartsAssemblyInfo.cache
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.RazorAssemblyInfo.cache
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.RazorAssemblyInfo.cs
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets.build.json
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets.development.json
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets\msbuild.DBConnectAjax.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets\msbuild.build.DBConnectAjax.props
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.DBConnectAjax.props
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.DBConnectAjax.props
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets.pack.json
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\scopedcss\bundle\DBConnectAjax.styles.css
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\scopedcss\projectbundle\DBConnectAjax.bundle.scp.css
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnec.48E83026.Up2Date
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\refint\DBConnectAjax.dll
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.pdb
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.genruntimeconfig.cache
+D:\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\ref\DBConnectAjax.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\appsettings.Development.json
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\appsettings.json
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.staticwebassets.runtime.json
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.staticwebassets.endpoints.json
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.exe
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.deps.json
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.runtimeconfig.json
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.pdb
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Humanizer.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.barcodes.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.bouncy-castle-connector.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.forms.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.io.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.kernel.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.layout.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.pdfa.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.pdfua.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.sign.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.styledxmlparser.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.svg.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\itext.commons.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Net.Http.Formatting.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Web.Http.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.Build.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.DotNet.PlatformAbstractions.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\Npgsql.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.Common.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.Configuration.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.Frameworks.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.LibraryModel.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.Packaging.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.ProjectModel.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.Protocol.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\NuGet.Versioning.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\PdfSharp.Charting.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\PdfSharp.Quality.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\PdfSharp.Snippets.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\PdfSharp.System.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\PdfSharp.WPFonts.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\PdfSharp.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.CodeDom.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\af\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ar\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\az\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\bg\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\da\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\el\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fa\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\he\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\hr\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\hu\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\hy\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\id\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\is\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ku\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\lv\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\mt\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\nb\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\nl\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ro\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\sk\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\sl\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\sr\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\sv\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\uk\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\vi\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\PdfSharp.Charting.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\bin\Debug\net8.0\de\PdfSharp.resources.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.csproj.AssemblyReference.cache
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.GeneratedMSBuildEditorConfig.editorconfig
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.AssemblyInfoInputs.cache
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.AssemblyInfo.cs
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.csproj.CoreCompileInputs.cache
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.MvcApplicationPartsAssemblyInfo.cache
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.RazorAssemblyInfo.cache
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.RazorAssemblyInfo.cs
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\scopedcss\bundle\DBConnectAjax.styles.css
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\scopedcss\projectbundle\DBConnectAjax.bundle.scp.css
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets.build.json
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets.development.json
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets\msbuild.DBConnectAjax.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets\msbuild.DBConnectAjax.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets\msbuild.build.DBConnectAjax.props
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.DBConnectAjax.props
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.DBConnectAjax.props
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets.pack.json
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnec.48E83026.Up2Date
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\refint\DBConnectAjax.dll
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.pdb
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.genruntimeconfig.cache
+D:\Amnex\Amnex-Projects to Show\Amnex projects to show\DBConnectAjax\DBConnectAjax\obj\Debug\net8.0\ref\DBConnectAjax.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\appsettings.Development.json
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\appsettings.json
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.staticwebassets.endpoints.json
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.staticwebassets.runtime.json
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.exe
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.deps.json
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.runtimeconfig.json
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\DBConnectAjax.pdb
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Humanizer.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\itext.barcodes.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\itext.bouncy-castle-connector.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\itext.forms.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\itext.io.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\itext.kernel.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\itext.layout.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\itext.pdfa.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\itext.pdfua.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\itext.sign.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\itext.styledxmlparser.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\itext.svg.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\itext.commons.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\System.Net.Http.Formatting.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\System.Web.Http.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Microsoft.Build.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Microsoft.DotNet.PlatformAbstractions.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\Npgsql.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\NuGet.Common.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\NuGet.Configuration.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\NuGet.Frameworks.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\NuGet.LibraryModel.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\NuGet.Packaging.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\NuGet.ProjectModel.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\NuGet.Protocol.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\NuGet.Versioning.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\PdfSharp.Charting.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\PdfSharp.Quality.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\PdfSharp.Snippets.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\PdfSharp.System.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\PdfSharp.WPFonts.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\PdfSharp.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\System.CodeDom.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\af\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ar\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\az\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\bg\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\cs\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\da\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\de\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\el\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\es\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\fa\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\fr\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\he\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\hr\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\hu\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\hy\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\id\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\is\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\it\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ja\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ku\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\lv\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\mt\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\nb\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\nl\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\pl\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\pt\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ro\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ru\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\sk\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\sl\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\sr\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\sv\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\tr\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\uk\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\vi\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\de\PdfSharp.Charting.resources.dll
+D:\Amnex\New folder\DBConnectAjax\bin\Debug\net8.0\de\PdfSharp.resources.dll
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.csproj.AssemblyReference.cache
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.GeneratedMSBuildEditorConfig.editorconfig
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.AssemblyInfoInputs.cache
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.AssemblyInfo.cs
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.csproj.CoreCompileInputs.cache
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.MvcApplicationPartsAssemblyInfo.cache
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.RazorAssemblyInfo.cache
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.RazorAssemblyInfo.cs
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\scopedcss\bundle\DBConnectAjax.styles.css
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\scopedcss\projectbundle\DBConnectAjax.bundle.scp.css
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\staticwebassets.build.json
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\staticwebassets.development.json
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\staticwebassets\msbuild.DBConnectAjax.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\staticwebassets\msbuild.DBConnectAjax.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\staticwebassets\msbuild.build.DBConnectAjax.props
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.DBConnectAjax.props
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.DBConnectAjax.props
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\staticwebassets.pack.json
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\DBConnec.48E83026.Up2Date
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.dll
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\refint\DBConnectAjax.dll
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.pdb
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\DBConnectAjax.genruntimeconfig.cache
+D:\Amnex\New folder\DBConnectAjax\obj\Debug\net8.0\ref\DBConnectAjax.dll

@@ -1,0 +1,84 @@
+﻿@model DBConnectAjax.Models.Ticket
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book My Seat</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/DBConnectAjax.styles.css" asp-append-version="true" />
+
+</head>
+<body>
+    <!-- Purchase Ticket Modal -->
+    <div class="modal fade" id="purchaseTicketModal" tabindex="-1" aria-labelledby="purchaseTicketModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="purchaseTicketModalLabel">Purchase Ticket</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="purchaseTicketForm">
+                        <div class="mb-3">
+                            <label asp-for="mname" class="form-label">Movie Name</label>
+                            <input type="text" class="form-control" id="movieName" readonly>
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="mprice" class="form-label">Ticket Price</label>
+                            <input type="text" class="form-control" id="ticketPrice" readonly>
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="mtickets" class="form-label">Number of Tickets</label>
+                            <input type="number" class="form-control" id="numberOfTickets" min="1">
+                        </div>
+                        <div class="mb-3">
+                            <label for="totalPrice" class="form-label">Total Price</label>
+                            <input type="text" class="form-control" id="totalPrice" readonly>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="background-color: #F2613F; border:none">Purchase</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ticket Confirmation Modal -->
+    <div class="modal fade" id="ticketConfirmationModal" tabindex="-1" aria-labelledby="ticketConfirmationModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="ticketConfirmationModalLabel">Ticket Confirmation</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <h5>Ticket Confirmed!</h5>
+                    <p>Thank you for purchasing the ticket. Below are the details:</p>
+                    <p><strong>Movie Name:</strong> <span id="confirmMovieName"></span></p>
+                    <p><strong>Number of Tickets:</strong> <span id="confirmNumberOfTickets"></span></p>
+                    <p><strong>Total Price:</strong> <span id="confirmTotalPrice"></span></p>
+                    <button id="downloadInvoiceBtn" class="btn btn-primary"style="background-color: #F2613F">Download Invoice</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="employeeList" class="align-content-xxl-between">
+        <!-- Employee data will be dynamically populated here -->
+    </div>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.3/html2pdf.bundle.min.js"></script>
+
+    @section Scripts {
+
+        <script src="~/js/SelectData.js"></script>
+        <script src="~/js/ticket.js"></script>
+    }
+
+</body>
+</html>

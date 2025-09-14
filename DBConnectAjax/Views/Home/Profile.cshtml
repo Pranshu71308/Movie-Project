@@ -1,0 +1,113 @@
+﻿@model DBConnectAjax.Models.Users
+@{
+    ViewData["Title"] = "Profile";
+    // Get the user role from ViewData
+    string userRole = ViewData["UserRole"] as string;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css">
+
+    <style>
+        body {
+            background-color: #FFFFFF;
+            color: #000000;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+
+        .container2 {
+            background-color:#F2613F;
+            max-width: 600px;
+            margin: 50px auto; /* Adjusted margin */
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Added box shadow */
+        }
+
+        .profile-info {
+            background-color: #F2613F;
+            color: #FFFFFF;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+
+            .profile-info h4 {
+                font-size: 1.5rem; /* Increased font size */
+                font-weight: bold; /* Added font weight */
+                margin-bottom: 20px; /* Increased margin */
+            }
+
+            .profile-info p {
+                font-size: 1.1rem; /* Increased font size */
+                line-height: 1.6; /* Increased line height */
+                margin-bottom: 10px;
+            }
+
+        #ShowTickets {
+            background-color: #9B3922;
+            border-color: #F2613F;
+            color: #FFFFFF;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1.1rem; /* Increased font size */
+            font-weight: bold; /* Added font weight */
+            margin-top: 20px; /* Added margin */
+        }
+
+            #ShowTickets:hover {
+                background-color: #9B3922;
+                border-color: #9B3922;
+            }
+        .profile-info p.highlight {
+            color: #FFFFFF;
+            background-color: #9B3922; /* Highlight color with opacity */
+            padding: 10px; /* Added padding */
+            border-radius: 5px; /* Added border radius */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container2">
+        <div class="profile-info">
+            <h4>Profile Information</h4>
+            <p><strong>First Name:</strong></p>
+            <p class="highlight">@Model.username</p>
+            <p><strong>Last Name:</strong></p>
+            <p class="highlight">@Model.LastName</p>
+            <p><strong>Email:</strong></p>
+            <p class="highlight">@Model.Email</pclass="highlight">
+        </div>
+
+        <!-- Show Tickets button with condition to hide for admin -->
+        @if (userRole != "Admin")
+        {
+            <button class="btn btn-primary" id="ShowTickets">Show Tickets</button>
+        }
+    </div>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script>
+        $(document).ready(function () {
+           
+
+            $('#ShowTickets').click(function () {
+                window.location.href = '/Home/Tickets';
+            });
+
+        });
+    </script>
+
+</body>
+</html>
